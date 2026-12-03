@@ -1979,5 +1979,220 @@
         }
       }
     ]
+  },
+  {
+    "collected_at": "2026-12-03T06:30:11.281337+00:00",
+    "sectors": [
+      {
+        "tag": "accounting-finance-jobs",
+        "vacancy_counts": {
+          "uk": 25376,
+          "london": 7347
+        }
+      },
+      {
+        "tag": "it-jobs",
+        "vacancy_counts": {
+          "uk": 55998,
+          "london": 17865
+        }
+      },
+      {
+        "tag": "sales-jobs",
+        "vacancy_counts": {
+          "uk": 37595,
+          "london": 8145
+        }
+      },
+      {
+        "tag": "customer-services-jobs",
+        "vacancy_counts": {
+          "uk": 8669,
+          "london": 997
+        }
+      },
+      {
+        "tag": "engineering-jobs",
+        "vacancy_counts": {
+          "uk": 63517,
+          "london": 7393
+        }
+      },
+      {
+        "tag": "hr-jobs",
+        "vacancy_counts": {
+          "uk": 6301,
+          "london": 1597
+        }
+      },
+      {
+        "tag": "healthcare-nursing-jobs",
+        "vacancy_counts": {
+          "uk": 33936,
+          "london": 3811
+        }
+      },
+      {
+        "tag": "hospitality-catering-jobs",
+        "vacancy_counts": {
+          "uk": 36010,
+          "london": 9461
+        }
+      },
+      {
+        "tag": "pr-advertising-marketing-jobs",
+        "vacancy_counts": {
+          "uk": 10327,
+          "london": 4073
+        }
+      },
+      {
+        "tag": "logistics-warehouse-jobs",
+        "vacancy_counts": {
+          "uk": 34496,
+          "london": 2039
+        }
+      },
+      {
+        "tag": "teaching-jobs",
+        "vacancy_counts": {
+          "uk": 56788,
+          "london": 10432
+        }
+      },
+      {
+        "tag": "trade-construction-jobs",
+        "vacancy_counts": {
+          "uk": 33625,
+          "london": 5716
+        }
+      },
+      {
+        "tag": "admin-jobs",
+        "vacancy_counts": {
+          "uk": 13023,
+          "london": 1928
+        }
+      },
+      {
+        "tag": "legal-jobs",
+        "vacancy_counts": {
+          "uk": 8927,
+          "london": 2263
+        }
+      },
+      {
+        "tag": "creative-design-jobs",
+        "vacancy_counts": {
+          "uk": 2515,
+          "london": 1099
+        }
+      },
+      {
+        "tag": "graduate-jobs",
+        "vacancy_counts": {
+          "uk": 5077,
+          "london": 1126
+        }
+      },
+      {
+        "tag": "retail-jobs",
+        "vacancy_counts": {
+          "uk": 14056,
+          "london": 1776
+        }
+      },
+      {
+        "tag": "consultancy-jobs",
+        "vacancy_counts": {
+          "uk": 5820,
+          "london": 1538
+        }
+      },
+      {
+        "tag": "manufacturing-jobs",
+        "vacancy_counts": {
+          "uk": 10472,
+          "london": 376
+        }
+      },
+      {
+        "tag": "scientific-qa-jobs",
+        "vacancy_counts": {
+          "uk": 5301,
+          "london": 966
+        }
+      },
+      {
+        "tag": "social-work-jobs",
+        "vacancy_counts": {
+          "uk": 24823,
+          "london": 2040
+        }
+      },
+      {
+        "tag": "travel-jobs",
+        "vacancy_counts": {
+          "uk": 20080,
+          "london": 649
+        }
+      },
+      {
+        "tag": "energy-oil-gas-jobs",
+        "vacancy_counts": {
+          "uk": 1507,
+          "london": 316
+        }
+      },
+      {
+        "tag": "property-jobs",
+        "vacancy_counts": {
+          "uk": 2712,
+          "london": 631
+        }
+      },
+      {
+        "tag": "charity-voluntary-jobs",
+        "vacancy_counts": {
+          "uk": 684,
+          "london": 151
+        }
+      },
+      {
+        "tag": "domestic-help-cleaning-jobs",
+        "vacancy_counts": {
+          "uk": 21622,
+          "london": 1847
+        }
+      },
+      {
+        "tag": "maintenance-jobs",
+        "vacancy_counts": {
+          "uk": 4509,
+          "london": 678
+        }
+      },
+      {
+        "tag": "part-time-jobs",
+        "vacancy_counts": {
+          "uk": 11175,
+          "london": 931
+        }
+      },
+      {
+        "tag": "other-general-jobs",
+        "vacancy_counts": {
+          "uk": 489,
+          "london": 78
+        }
+      },
+      {
+        "tag": "unknown",
+        "vacancy_counts": {
+          "uk": 7,
+          "london": 2
+        }
+      }
+    ]
   }
 ]
