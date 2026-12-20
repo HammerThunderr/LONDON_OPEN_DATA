@@ -1,168 +1,168 @@
 {
   "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics",
-  "scraped_at": "2026-11-20T13:30:36+00:00",
-  "value_label": "Rental price (Oct 2026)",
+  "scraped_at": "2026-12-20T10:21:33+00:00",
+  "value_label": "Rental price (Nov 2026)",
   "note": "ONS Price Index of Private Rents (PIPR): average monthly private rent, all categories. City of London not published by ONS (low sample).",
   "boroughs": [
     {
       "code": "E09000002",
       "name": "Barking and Dagenham",
-      "monthly_rent": 1704.0
+      "monthly_rent": 1708.0
     },
     {
       "code": "E09000003",
       "name": "Barnet",
-      "monthly_rent": 1959.0
+      "monthly_rent": 1965.0
     },
     {
       "code": "E09000004",
       "name": "Bexley",
-      "monthly_rent": 1546.0
+      "monthly_rent": 1551.0
     },
     {
       "code": "E09000005",
       "name": "Brent",
-      "monthly_rent": 2022.0
+      "monthly_rent": 2026.0
     },
     {
       "code": "E09000006",
       "name": "Bromley",
-      "monthly_rent": 1706.0
+      "monthly_rent": 1720.0
     },
     {
       "code": "E09000007",
       "name": "Camden",
-      "monthly_rent": 2844.0
+      "monthly_rent": 2850.0
     },
     {
       "code": "E09000008",
       "name": "Croydon",
-      "monthly_rent": 1594.0
+      "monthly_rent": 1601.0
     },
     {
       "code": "E09000009",
       "name": "Ealing",
-      "monthly_rent": 2131.0
+      "monthly_rent": 2129.0
     },
     {
       "code": "E09000010",
       "name": "Enfield",
-      "monthly_rent": 1837.0
+      "monthly_rent": 1843.0
     },
     {
       "code": "E09000011",
       "name": "Greenwich",
-      "monthly_rent": 2003.0
+      "monthly_rent": 2011.0
     },
     {
       "code": "E09000012",
       "name": "Hackney",
-      "monthly_rent": 2680.0
+      "monthly_rent": 2693.0
     },
     {
       "code": "E09000013",
       "name": "Hammersmith and Fulham",
-      "monthly_rent": 2880.0
+      "monthly_rent": 2889.0
     },
     {
       "code": "E09000014",
       "name": "Haringey",
-      "monthly_rent": 2238.0
+      "monthly_rent": 2251.0
     },
     {
       "code": "E09000015",
       "name": "Harrow",
-      "monthly_rent": 1784.0
+      "monthly_rent": 1788.0
     },
     {
       "code": "E09000016",
       "name": "Havering",
-      "monthly_rent": 1571.0
+      "monthly_rent": 1576.0
     },
     {
       "code": "E09000017",
       "name": "Hillingdon",
-      "monthly_rent": 1594.0
+      "monthly_rent": 1606.0
     },
     {
       "code": "E09000018",
       "name": "Hounslow",
-      "monthly_rent": 1970.0
+      "monthly_rent": 1969.0
     },
     {
       "code": "E09000019",
       "name": "Islington",
-      "monthly_rent": 2894.0
+      "monthly_rent": 2904.0
     },
     {
       "code": "E09000020",
       "name": "Kensington and Chelsea",
-      "monthly_rent": 3765.0
+      "monthly_rent": 3759.0
     },
     {
       "code": "E09000021",
       "name": "Kingston upon Thames",
-      "monthly_rent": 1832.0
+      "monthly_rent": 1845.0
     },
     {
       "code": "E09000022",
       "name": "Lambeth",
-      "monthly_rent": 2559.0
+      "monthly_rent": 2573.0
     },
     {
       "code": "E09000023",
       "name": "Lewisham",
-      "monthly_rent": 1838.0
+      "monthly_rent": 1847.0
     },
     {
       "code": "E09000024",
       "name": "Merton",
-      "monthly_rent": 2192.0
+      "monthly_rent": 2204.0
     },
     {
       "code": "E09000025",
       "name": "Newham",
-      "monthly_rent": 1940.0
+      "monthly_rent": 1953.0
     },
     {
       "code": "E09000026",
       "name": "Redbridge",
-      "monthly_rent": 1744.0
+      "monthly_rent": 1753.0
     },
     {
       "code": "E09000027",
       "name": "Richmond upon Thames",
-      "monthly_rent": 2367.0
+      "monthly_rent": 2377.0
     },
     {
       "code": "E09000028",
       "name": "Southwark",
-      "monthly_rent": 2538.0
+      "monthly_rent": 2549.0
     },
     {
       "code": "E09000029",
       "name": "Sutton",
-      "monthly_rent": 1580.0
+      "monthly_rent": 1589.0
     },
     {
       "code": "E09000030",
       "name": "Tower Hamlets",
-      "monthly_rent": 2472.0
+      "monthly_rent": 2478.0
     },
     {
       "code": "E09000031",
       "name": "Waltham Forest",
-      "monthly_rent": 1791.0
+      "monthly_rent": 1809.0
     },
     {
       "code": "E09000032",
       "name": "Wandsworth",
-      "monthly_rent": 2651.0
+      "monthly_rent": 2658.0
     },
     {
       "code": "E09000033",
       "name": "Westminster",
-      "monthly_rent": 3217.0
+      "monthly_rent": 3205.0
     }
   ]
 }
